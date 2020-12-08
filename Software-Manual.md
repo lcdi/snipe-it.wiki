@@ -1,4 +1,4 @@
-This is some of what I've learned about Snipe-IT:
+An overview of some snipeit hot points
 -------------------------------------------------------------
 **Items (Assets, licenses, accessories, consumables, components) :**
 
@@ -43,6 +43,6 @@ The software can be customized in the admin settings panel under branding where 
 
 - Items can be identified as requestable, once marked they then show up in the requestables menu where users can request to check them out.
 
-**Addditional Info:**
+**Additional Info:**
 
 More information can be found in the [Snipe-IT user manual and documentation](https://snipe-it.readme.io/docs/overview).
