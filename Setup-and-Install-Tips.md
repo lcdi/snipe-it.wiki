@@ -1,6 +1,5 @@
 Some quick setup/troubleshooting tips:
 ----------------------------------------
-----------------------------------------
 
 
 - First, you're going to want to follow the Snipe-IT installation [guide](https://snipe-it.readme.io/docs/installation) in their documentation, it has all of the basic steps for installation
