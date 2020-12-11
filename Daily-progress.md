@@ -2,6 +2,7 @@ At the Leahy Center, we keep a log of what we've done.  If this is your first ti
 
 Follow the follow the following template as closely as you can, to keep it consistent:
 
+```
 **Accomplished this shift:**
 
 **Questions:**
@@ -11,3 +12,4 @@ Follow the follow the following template as closely as you can, to keep it consi
 (may be empty)
 
 **Working on Next Shift:**
+```
